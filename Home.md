@@ -4,6 +4,6 @@ Welcome to the DOL-Save-Unpacker wiki!
 
 Use the Links Bellow to get started.
 
-### Save Manipulation
+### [Save Manipulation](https://github.com/Internet-Anon/DOL-Save-Unpacker/wiki/Save-Manipulation)
 
-### Json Tag Values
+### [Json Tag Values](https://github.com/Internet-Anon/DOL-Save-Unpacker/wiki/Json-Tags)
